@@ -1,0 +1,274 @@
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: LTIM.NS"}}}
+$LTIM.NS: possibly delisted; no price data found  (period=2y) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['LTIM.NS']: possibly delisted; no price data found  (period=2y) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['METROPOLIS.NS']: TypeError("'NoneType' object is not subscriptable")
+✓ yfinance is installed - will fetch REAL Yahoo Finance data
+
+====================================================================================================
+DYNAMIC ML — PER-STOCK 3D / 5D / 7D WEIGHTED HORIZON OPTIMISER
+====================================================================================================
+
+Data Mode: REAL Yahoo Finance
+History: 2 years | Horizons tested: [3, 5, 7] | Threshold: 0.4
+Target: volume+time weighted | Anti-chase: 5% | Universe: 118 stocks
+
+  [NIFTY50] Adani Enterprises... ✓ Best=3D Sharpe=-0.28 Sortino=-0.60 MD=-99.3% WR=39%
+  [NIFTY50] Adani Ports... ✓ Best=7D Sharpe=-0.65 Sortino=-1.16 MD=-8.4% WR=33%
+  [NIFTY50] Apollo Hospitals... ✓ Best=3D Sharpe=0.12 Sortino=0.24 MD=-32.6% WR=46%
+  [NIFTY50] Asian Paints... ✓ Best=5D Sharpe=10.43 Sortino=1988468110.67 MD=-1.5% WR=92%
+  [NIFTY50] Axis Bank... ✓ Best=3D Sharpe=-0.01 Sortino=-0.01 MD=-13.2% WR=61%
+  [NIFTY50] Bajaj Auto... ✓ Best=3D Sharpe=0.57 Sortino=1.06 MD=-15.8% WR=50%
+  [NIFTY50] Bajaj Finance... ✓ Best=5D Sharpe=0.46 Sortino=1.03 MD=-46.5% WR=45%
+  [NIFTY50] Bajaj Finserv... ✓ Best=7D Sharpe=0.68 Sortino=1.67 MD=-20.2% WR=48%
+  [NIFTY50] Bharat Electronics... ✓ Best=5D Sharpe=4.28 Sortino=616135783.07 MD=-1.9% WR=83%
+  [NIFTY50] BPCL... ✓ Best=5D Sharpe=1.05 Sortino=1.52 MD=-15.7% WR=60%
+  [NIFTY50] Bharti Airtel... ✓ Best=3D Sharpe=0.40 Sortino=0.96 MD=-21.1% WR=43%
+  [NIFTY50] Britannia... ✓ Best=3D Sharpe=-0.74 Sortino=-0.85 MD=-13.0% WR=48%
+  [NIFTY50] Cipla... ✓ Best=3D Sharpe=-0.25 Sortino=-0.47 MD=-47.0% WR=54%
+  [NIFTY50] Coal India... ✓ Best=7D Sharpe=3.63 Sortino=1603270814.15 MD=-5.8% WR=88%
+  [NIFTY50] Dr Reddy's... ✓ Best=7D Sharpe=2.64 Sortino=4.39 MD=-28.0% WR=73%
+  [NIFTY50] Eicher Motors... ✓ Best=5D Sharpe=1.11 Sortino=3.79 MD=-9.7% WR=53%
+  [NIFTY50] Grasim... ✓ Best=7D Sharpe=1.74 Sortino=2.03 MD=-11.1% WR=77%
+  [NIFTY50] HCL Tech... ✓ Best=3D Sharpe=-1.45 Sortino=-1.65 MD=-68.0% WR=44%
+  [NIFTY50] HDFC Bank... ✓ Best=3D Sharpe=2.19 Sortino=4.93 MD=-6.9% WR=54%
+  [NIFTY50] HDFC Life... ✓ Best=7D Sharpe=1.15 Sortino=2.53 MD=-13.7% WR=50%
+  [NIFTY50] Hero MotoCorp... ✓ Best=7D Sharpe=-2.59 Sortino=-4.78 MD=-23.8% WR=25%
+  [NIFTY50] Hindalco... ✓ Best=5D Sharpe=1.74 Sortino=2.83 MD=-43.6% WR=69%
+  [NIFTY50] Hindustan Unilever... ✓ Best=3D Sharpe=-0.84 Sortino=-0.85 MD=-20.6% WR=53%
+  [NIFTY50] ICICI Bank... ✓ Best=7D Sharpe=10.92 Sortino=4708544341.32 MD=0.0% WR=80%
+  [NIFTY50] IndusInd Bank... ✓ Best=5D Sharpe=1.38 Sortino=2.17 MD=-46.1% WR=56%
+  [NIFTY50] Infosys... ✓ Best=3D Sharpe=-0.49 Sortino=-0.74 MD=-69.3% WR=50%
+  [NIFTY50] ITC... ✓ Best=3D Sharpe=-2.90 Sortino=-3.30 MD=-86.8% WR=28%
+  [NIFTY50] JSW Steel... ✓ Best=3D Sharpe=0.84 Sortino=1.33 MD=-24.3% WR=58%
+  [NIFTY50] Kotak Bank... ✓ Best=3D Sharpe=0.51 Sortino=0.93 MD=-7.1% WR=46%
+  [NIFTY50] L&T... ✓ Best=3D Sharpe=-2.48 Sortino=-3.25 MD=-11.0% WR=41%
+  [NIFTY50] Mahindra & Mahindra... ✓ Best=3D Sharpe=-0.39 Sortino=-0.54 MD=-37.9% WR=51%
+  [NIFTY50] Maruti Suzuki... ✓ Best=3D Sharpe=-0.49 Sortino=-0.74 MD=-25.0% WR=51%
+  [NIFTY50] Nestle India... ✓ Best=7D Sharpe=1.48 Sortino=10.52 MD=-11.5% WR=71%
+  [NIFTY50] NTPC... ✓ Best=7D Sharpe=2.04 Sortino=5.36 MD=-9.2% WR=56%
+  [NIFTY50] ONGC... ✓ Best=7D Sharpe=1.79 Sortino=3.44 MD=-3.2% WR=60%
+  [NIFTY50] Power Grid... ✓ Best=3D Sharpe=1.07 Sortino=2.14 MD=-18.7% WR=48%
+  [NIFTY50] Reliance... ✓ Best=3D Sharpe=-4.10 Sortino=-5.18 MD=-30.8% WR=32%
+  [NIFTY50] SBI Life... ✓ Best=7D Sharpe=1.54 Sortino=3.65 MD=-15.8% WR=54%
+  [NIFTY50] State Bank of India... ✓ Best=5D Sharpe=2.86 Sortino=9.33 MD=-9.3% WR=71%
+  [NIFTY50] Shriram Finance... ✓ Best=5D Sharpe=4.26 Sortino=10.41 MD=-9.5% WR=80%
+  [NIFTY50] Sun Pharma... ✓ Best=7D Sharpe=12.39 Sortino=12.39 MD=0.0% WR=100%
+  [NIFTY50] Tata Consumer... ✓ Best=5D Sharpe=-0.84 Sortino=-3.31 MD=-12.1% WR=36%
+  [NIFTY50] Tata Motors... ✓ Best=3D Sharpe=0.01 Sortino=0.02 MD=-82.2% WR=46%
+  [NIFTY50] Tata Steel... ✓ Best=5D Sharpe=3.17 Sortino=5.86 MD=-11.8% WR=69%
+  [NIFTY50] TCS... ✓ Best=3D Sharpe=-2.45 Sortino=-3.46 MD=-73.0% WR=33%
+  [NIFTY50] Tech Mahindra... ✓ Best=7D Sharpe=2.01 Sortino=3.04 MD=-31.5% WR=75%
+  [NIFTY50] Titan... ✓ Best=7D Sharpe=10.21 Sortino=4939621145.47 MD=-0.8% WR=83%
+  [NIFTY50] Trent... ✓ Best=3D Sharpe=-1.38 Sortino=-1.49 MD=-147.4% WR=35%
+  [NIFTY50] UltraTech Cement... ✓ Best=3D Sharpe=-3.55 Sortino=-6.63 MD=-8.5% WR=33%
+  [NIFTY50] Wipro... ✓ Best=3D Sharpe=-0.20 Sortino=-0.27 MD=-62.4% WR=51%
+  [MID] Persistent... ✓ Best=7D Sharpe=4.04 Sortino=8.63 MD=-13.8% WR=72%
+  [MID] Dixon Tech... ✓ Best=3D Sharpe=-0.94 Sortino=-1.77 MD=-95.8% WR=40%
+  [MID] Kaynes Tech... ✓ Best=7D Sharpe=-0.88 Sortino=-1.13 MD=-156.0% WR=39%
+  [MID] KPIT Tech... ✓ Best=3D Sharpe=-1.04 Sortino=-1.78 MD=-87.9% WR=47%
+  [MID] Eternal (Zomato)... ✓ Best=3D Sharpe=-0.09 Sortino=-0.15 MD=-42.0% WR=48%
+  [MID] Paytm... ✓ Best=3D Sharpe=-0.06 Sortino=-0.10 MD=-52.9% WR=44%
+  [MID] Angel One... ✓ Best=3D Sharpe=1.54 Sortino=3.02 MD=-70.2% WR=52%
+  [MID] IRCTC... ✓ Best=7D Sharpe=-2.77 Sortino=-3.61 MD=-79.8% WR=26%
+  [MID] CDSL... ✓ Best=3D Sharpe=-1.51 Sortino=-2.33 MD=-100.6% WR=43%
+  [MID] Indian Hotels... ✓ Best=3D Sharpe=-1.67 Sortino=-2.38 MD=-73.1% WR=43%
+  [MID] Voltas... ✓ Best=3D Sharpe=1.74 Sortino=3.68 MD=-26.3% WR=54%
+  [MID] Nykaa... ✓ Best=3D Sharpe=-0.50 Sortino=-1.06 MD=-41.5% WR=48%
+  [MID] PB Fintech... ✓ Best=5D Sharpe=1.78 Sortino=3.26 MD=-19.6% WR=52%
+  [MID] M&S Financial... ✓ Best=5D Sharpe=12.47 Sortino=12.47 MD=0.0% WR=100%
+  [MID] AU Small Finance... ✓ Best=3D Sharpe=1.06 Sortino=2.03 MD=-12.1% WR=50%
+  [MID] Cholamandalam Finance... ✓ Best=7D Sharpe=0.30 Sortino=0.61 MD=-25.1% WR=41%
+  [MID] Coforge... ✓ Best=3D Sharpe=-0.95 Sortino=-1.52 MD=-115.4% WR=38%
+  [MID] Container Corp... ✓ Best=3D Sharpe=-0.77 Sortino=-1.15 MD=-57.8% WR=46%
+  [MID] Cummins India... ✓ Best=7D Sharpe=3.98 Sortino=1517994882.45 MD=-2.4% WR=86%
+  [MID] Delhivery... ✓ Best=3D Sharpe=-0.03 Sortino=-0.08 MD=-22.2% WR=44%
+  [MID] Godrej Properties... ✓ Best=3D Sharpe=-0.63 Sortino=-0.98 MD=-75.7% WR=49%
+  [MID] HUDCO... ✓ Best=3D Sharpe=-1.27 Sortino=-1.97 MD=-69.2% WR=45%
+  [MID] IDFC First Bank... ✓ Best=5D Sharpe=3.48 Sortino=10.75 MD=-4.8% WR=56%
+  [MID] Indian Energy Exchange... ✓ Best=3D Sharpe=-0.97 Sortino=-1.55 MD=-59.5% WR=45%
+  [MID] Jubilant Foodworks... ✓ Best=3D Sharpe=-1.76 Sortino=-3.20 MD=-93.1% WR=36%
+  [MID] LTIMindtree... ✓ Best=3D Sharpe=-0.31 Sortino=-0.41 MD=-38.6% WR=52%
+  [MID] Marico... ✓ Best=3D Sharpe=-4.42 Sortino=-7.22 MD=-6.6% WR=17%
+  [MID] Max Healthcare... ✓ Best=3D Sharpe=-0.53 Sortino=-0.85 MD=-45.4% WR=49%
+  [MID] Muthoot Finance... ✓ Best=3D Sharpe=0.28 Sortino=0.36 MD=-59.7% WR=55%
+  [MID] PI Industries... ✓ Best=3D Sharpe=-1.83 Sortino=-2.35 MD=-75.7% WR=44%
+  [MID] PNB Housing... ✓ Best=3D Sharpe=1.78 Sortino=3.87 MD=-38.4% WR=53%
+  [MID] Sona BLW... ✓ Best=7D Sharpe=6.04 Sortino=63.61 MD=-1.2% WR=75%
+  [MID] Tata Elxsi... ✓ Best=5D Sharpe=-0.53 Sortino=-1.23 MD=-68.4% WR=43%
+  [MID] Tube Investments... ✓ Best=3D Sharpe=0.73 Sortino=1.70 MD=-85.5% WR=50%
+  [SMALL] Happiest Minds... ✓ Best=3D Sharpe=-0.99 Sortino=-2.26 MD=-90.3% WR=32%
+  [SMALL] Waaree Energies... ✓ Best=7D Sharpe=4.71 Sortino=18.12 MD=-7.2% WR=67%
+  [SMALL] Zaggle... ✓ Best=3D Sharpe=-1.37 Sortino=-1.90 MD=-112.0% WR=47%
+  [SMALL] Syrma SGS... ✓ Best=3D Sharpe=1.08 Sortino=1.98 MD=-37.6% WR=52%
+  [SMALL] RR Kabel... ✓ Best=5D Sharpe=3.01 Sortino=7.29 MD=-17.4% WR=61%
+  [SMALL] Senco Gold... ✓ Best=3D Sharpe=1.04 Sortino=2.69 MD=-33.3% WR=45%
+  [SMALL] Nazara Tech... ✓ Best=3D Sharpe=0.77 Sortino=1.67 MD=-17.0% WR=46%
+  [SMALL] Ideaforge... ✓ Best=3D Sharpe=0.77 Sortino=1.93 MD=-61.7% WR=44%
+  [SMALL] Signature Global... ✓ Best=3D Sharpe=0.04 Sortino=0.07 MD=-96.6% WR=45%
+  [SMALL] Equitas... ✓ Best=3D Sharpe=1.22 Sortino=1.93 MD=-42.8% WR=49%
+  [SMALL] CAMS... ✓ Best=3D Sharpe=0.62 Sortino=1.02 MD=-45.9% WR=52%
+  [SMALL] Orient Electric... ✓ Best=7D Sharpe=0.29 Sortino=0.54 MD=-29.6% WR=59%
+  [SMALL] Doms Industries... ✓ Best=3D Sharpe=-0.81 Sortino=-1.25 MD=-44.5% WR=49%
+  [SMALL] Supriya Lifescience... ✓ Best=3D Sharpe=1.59 Sortino=3.41 MD=-48.0% WR=56%
+  [SMALL] Aarti Drugs... ✓ Best=7D Sharpe=1.12 Sortino=2.05 MD=-51.6% WR=61%
+  [SMALL] APL Apollo... ✓ Best=5D Sharpe=4.70 Sortino=15.85 MD=-3.9% WR=73%
+  [SMALL] Astral... ✓ Best=5D Sharpe=9.57 Sortino=3517157941.07 MD=-2.0% WR=89%
+  [SMALL] Balaji Amines... ✓ Best=5D Sharpe=1.37 Sortino=3.53 MD=-89.0% WR=41%
+  [SMALL] CarTrade... ✓ Best=3D Sharpe=-0.88 Sortino=-1.69 MD=-107.0% WR=38%
+  [SMALL] CEAT... ✓ Best=7D Sharpe=-1.03 Sortino=-1.57 MD=-37.9% WR=41%
+  [SMALL] Cera Sanitaryware... ✓ Best=3D Sharpe=0.52 Sortino=1.38 MD=-42.9% WR=44%
+  [SMALL] Clean Science... ✓ Best=3D Sharpe=-0.36 Sortino=-0.58 MD=-58.3% WR=42%
+  [SMALL] Eris Lifesciences... ✓ Best=5D Sharpe=1.24 Sortino=3.15 MD=-11.9% WR=41%
+  [SMALL] Granules India... ✓ Best=3D Sharpe=2.54 Sortino=5.78 MD=-7.2% WR=58%
+  [SMALL] JB Chemicals... ✓ Best=7D Sharpe=3.44 Sortino=7.18 MD=-3.6% WR=74%
+  [SMALL] Kalyan Jewellers... ✓ Best=3D Sharpe=-1.15 Sortino=-1.47 MD=-93.7% WR=43%
+  [SMALL] KRBL... ✓ Best=3D Sharpe=0.06 Sortino=0.12 MD=-58.2% WR=49%
+  [SMALL] Laurus Labs... ✓ Best=3D Sharpe=2.19 Sortino=3.16 MD=-40.6% WR=66%
+  [SMALL] Metropolis Healthcare... ✓ Best=3D Sharpe=0.59 Sortino=1.17 MD=-52.7% WR=54%
+  [SMALL] Navin Fluorine... ✓ Best=7D Sharpe=2.00 Sortino=6.76 MD=-12.2% WR=59%
+  [SMALL] Praj Industries... ✓ Best=5D Sharpe=-2.34 Sortino=-5.04 MD=-22.0% WR=36%
+  [SMALL] Redington... ✓ Best=3D Sharpe=0.60 Sortino=1.48 MD=-41.8% WR=45%
+  [SMALL] Route Mobile... ✓ Best=3D Sharpe=-3.86 Sortino=-6.57 MD=-50.6% WR=31%
+  [SMALL] Sobha... ✓ Best=3D Sharpe=0.58 Sortino=0.95 MD=-80.0% WR=48%
+
+====================================================================================================
+TOP 20 STOCKS — DYNAMIC ENSEMBLE (best horizon per stock)
+====================================================================================================
+
+1. M&S Financial        (MFSL.NS        ) 🚀  [Best: 5D]
+   Sharpe: 12.47 | Sortino: 12.47 | MD: 0.0% | Avg: 5.45%
+   WR: 100% | Trades: 10 | CV: 59%
+   Entry: ₹1604.20 | SL: ₹1505.06 | T1: ₹1662.78 | T2: ₹1716.86 | R:R 0.59:1
+   Horizon test: 3D→S=2.1 | 5D→S=12.5
+
+2. Sun Pharma           (SUNPHARMA.NS   ) 🚀  [Best: 7D]
+   Sharpe: 12.39 | Sortino: 12.39 | MD: 0.0% | Avg: 4.62%
+   WR: 100% | Trades: 11 | CV: 45%
+   Entry: ₹1782.20 | SL: ₹1702.03 | T1: ₹1848.53 | T2: ₹1909.75 | R:R 0.83:1
+   Horizon test: 3D→S=2.0 | 5D→S=3.1 | 7D→S=12.4
+
+3. ICICI Bank           (ICICIBANK.NS   ) 🚀  [Best: 7D]
+   Sharpe: 10.92 | Sortino: 4708544341.32 | MD: 0.0% | Avg: 7.85%
+   WR: 80% | Trades: 5 | CV: 64%
+   Entry: ₹1262.10 | SL: ₹1208.75 | T1: ₹1306.24 | T2: ₹1346.98 | R:R 0.83:1
+   Horizon test: 3D→S=3.0 | 5D→S=3.4 | 7D→S=10.9
+
+4. Asian Paints         (ASIANPAINT.NS  ) 🚀  [Best: 5D]
+   Sharpe: 10.43 | Sortino: 1988468110.67 | MD: -1.5% | Avg: 2.80%
+   WR: 92% | Trades: 13 | CV: 63%
+   Entry: ₹2686.70 | SL: ₹2553.43 | T1: ₹2765.45 | T2: ₹2838.15 | R:R 0.59:1
+   Horizon test: 3D→S=-1.8 | 5D→S=10.4 | 7D→S=-3.5
+
+5. Titan                (TITAN.NS       ) 🚀  [Best: 7D]
+   Sharpe: 10.21 | Sortino: 4939621145.47 | MD: -0.8% | Avg: 8.23%
+   WR: 83% | Trades: 6 | CV: 57%
+   Entry: ₹4260.20 | SL: ₹4064.97 | T1: ₹4421.71 | T2: ₹4570.80 | R:R 0.83:1
+   Horizon test: 3D→S=3.9 | 5D→S=4.2 | 7D→S=10.2
+
+6. Astral               (ASTRAL.NS      ) 🚀  [Best: 5D]
+   Sharpe: 9.57 | Sortino: 3517157941.07 | MD: -2.0% | Avg: 4.95%
+   WR: 89% | Trades: 9 | CV: 59%
+   Entry: ₹1518.80 | SL: ₹1417.08 | T1: ₹1578.91 | T2: ₹1634.39 | R:R 0.59:1
+   Horizon test: 3D→S=1.6 | 5D→S=9.6 | 7D→S=6.4
+
+7. Sona BLW             (SONACOMS.NS    ) 🚀  [Best: 7D]
+   Sharpe: 6.04 | Sortino: 63.61 | MD: -1.2% | Avg: 4.49%
+   WR: 75% | Trades: 12 | CV: 47%
+   Entry: ₹602.30 | SL: ₹567.24 | T1: ₹631.30 | T2: ₹658.07 | R:R 0.83:1
+   Horizon test: 3D→S=3.2 | 5D→S=3.1 | 7D→S=6.0
+
+8. Waaree Energies      (WAAREEENER.NS  ) 🚀  [Best: 7D]
+   Sharpe: 4.71 | Sortino: 18.12 | MD: -7.2% | Avg: 5.67%
+   WR: 67% | Trades: 12 | CV: 58%
+   Entry: ₹3053.00 | SL: ₹2883.79 | T1: ₹3192.98 | T2: ₹3322.20 | R:R 0.83:1
+   Horizon test: 3D→S=-2.5 | 5D→S=5.5 | 7D→S=4.7
+
+9. APL Apollo           (APLAPOLLO.NS   ) 🚀  [Best: 5D]
+   Sharpe: 4.70 | Sortino: 15.85 | MD: -3.9% | Avg: 2.11%
+   WR: 73% | Trades: 11 | CV: 68%
+   Entry: ₹1822.60 | SL: ₹1716.81 | T1: ₹1885.11 | T2: ₹1942.81 | R:R 0.59:1
+   Horizon test: 3D→S=3.4 | 5D→S=4.7 | 7D→S=-0.4
+
+10. Bharat Electronics   (BEL.NS         ) 🚀  [Best: 5D]
+   Sharpe: 4.28 | Sortino: 616135783.07 | MD: -1.9% | Avg: 0.87%
+   WR: 83% | Trades: 6 | CV: 62%
+   Entry: ₹408.20 | SL: ₹389.50 | T1: ₹419.25 | T2: ₹429.45 | R:R 0.59:1
+   Horizon test: 3D→S=-0.2 | 5D→S=4.3
+
+11. Shriram Finance      (SHRIRAMFIN.NS  ) 🚀  [Best: 5D]
+   Sharpe: 4.26 | Sortino: 10.41 | MD: -9.5% | Avg: 2.03%
+   WR: 80% | Trades: 30 | CV: 56%
+   Entry: ₹923.30 | SL: ₹872.67 | T1: ₹953.22 | T2: ₹980.84 | R:R 0.59:1
+   Horizon test: 3D→S=2.1 | 5D→S=4.3 | 7D→S=3.2
+
+12. Persistent           (PERSISTENT.NS  ) 🚀  [Best: 7D]
+   Sharpe: 4.04 | Sortino: 8.63 | MD: -13.8% | Avg: 2.96%
+   WR: 72% | Trades: 43 | CV: 53%
+   Entry: ₹5038.50 | SL: ₹4637.99 | T1: ₹5369.83 | T2: ₹5675.68 | R:R 0.83:1
+   Horizon test: 3D→S=0.7 | 5D→S=3.0 | 7D→S=4.0
+
+13. Cummins India        (CUMMINSIND.NS  ) 🚀  [Best: 7D]
+   Sharpe: 3.98 | Sortino: 1517994882.45 | MD: -2.4% | Avg: 2.53%
+   WR: 86% | Trades: 7 | CV: 57%
+   Entry: ₹5784.00 | SL: ₹5379.12 | T1: ₹6118.94 | T2: ₹6428.12 | R:R 0.83:1
+   Horizon test: 3D→S=1.4 | 5D→S=3.4 | 7D→S=4.0
+
+14. Coal India           (COALINDIA.NS   ) 🚀  [Best: 7D]
+   Sharpe: 3.63 | Sortino: 1603270814.15 | MD: -5.8% | Avg: 2.67%
+   WR: 88% | Trades: 8 | CV: 58%
+   Entry: ₹472.30 | SL: ₹443.28 | T1: ₹496.31 | T2: ₹518.47 | R:R 0.83:1
+   Horizon test: 3D→S=0.5 | 5D→S=2.2 | 7D→S=3.6
+
+15. IDFC First Bank      (IDFCFIRSTB.NS  ) 🚀  [Best: 5D]
+   Sharpe: 3.48 | Sortino: 10.75 | MD: -4.8% | Avg: 1.31%
+   WR: 56% | Trades: 9 | CV: 71%
+   Entry: ₹72.35 | SL: ₹69.02 | T1: ₹74.32 | T2: ₹76.13 | R:R 0.59:1
+   Horizon test: 3D→S=1.0 | 5D→S=3.5 | 7D→S=1.4
+
+16. JB Chemicals         (JBCHEPHARM.NS  ) 🚀  [Best: 7D]
+   Sharpe: 3.44 | Sortino: 7.18 | MD: -3.6% | Avg: 1.39%
+   WR: 74% | Trades: 27 | CV: 40%
+   Entry: ₹2169.30 | SL: ₹2042.77 | T1: ₹2273.98 | T2: ₹2370.60 | R:R 0.83:1
+   Horizon test: 3D→S=1.8 | 5D→S=2.3 | 7D→S=3.4
+
+17. Tata Steel           (TATASTEEL.NS   ) 🚀  [Best: 5D]
+   Sharpe: 3.17 | Sortino: 5.86 | MD: -11.8% | Avg: 1.64%
+   WR: 69% | Trades: 32 | CV: 63%
+   Entry: ₹206.77 | SL: ₹196.33 | T1: ₹212.94 | T2: ₹218.63 | R:R 0.59:1
+   Horizon test: 3D→S=0.4 | 5D→S=3.2 | 7D→S=3.0
+
+18. RR Kabel             (RRKABEL.NS     ) 🚀  [Best: 5D]
+   Sharpe: 3.01 | Sortino: 7.29 | MD: -17.4% | Avg: 2.49%
+   WR: 61% | Trades: 18 | CV: 62%
+   Entry: ₹2223.40 | SL: ₹2035.91 | T1: ₹2334.19 | T2: ₹2436.45 | R:R 0.59:1
+   Horizon test: 3D→S=-0.9 | 5D→S=3.0 | 7D→S=2.1
+
+19. State Bank of India  (SBIN.NS        ) ⭐  [Best: 5D]
+   Sharpe: 2.86 | Sortino: 9.33 | MD: -9.3% | Avg: 1.32%
+   WR: 71% | Trades: 31 | CV: 67%
+   Entry: ₹977.70 | SL: ₹937.23 | T1: ₹1001.62 | T2: ₹1023.69 | R:R 0.59:1
+   Horizon test: 3D→S=0.8 | 5D→S=2.9 | 7D→S=0.8
+
+20. Dr Reddy's           (DRREDDY.NS     ) ⭐  [Best: 7D]
+   Sharpe: 2.64 | Sortino: 4.39 | MD: -28.0% | Avg: 1.33%
+   WR: 73% | Trades: 51 | CV: 66%
+   Entry: ₹1278.20 | SL: ₹1225.93 | T1: ₹1321.44 | T2: ₹1361.35 | R:R 0.83:1
+   Horizon test: 3D→S=0.6 | 5D→S=2.5 | 7D→S=2.6
+
+  Best horizon distribution (top 20): 3D=0 | 5D=10 | 7D=10
+
+====================================================================================================
+MODEL COMPARISON (avg Sharpe of top-20 per model)
+====================================================================================================
+  xgboost          → Top-20 avg Sharpe: 3.19 | avg WR: 66% | stocks: 20
+  lightgbm         → Top-20 avg Sharpe: 10.72 | avg WR: 81% | stocks: 20
+  random_forest    → Top-20 avg Sharpe: 4.29 | avg WR: 68% | stocks: 20
+  ensemble         → Top-20 avg Sharpe: 6.01 | avg WR: 79% | stocks: 20
+
+✓ Results saved to /Users/tenoasir/Desktop/files/ml_results_final.json
+
+118 stocks analyzed | Ensemble Sharpe > 3.0: 18

@@ -1,0 +1,81 @@
+✓ yfinance is installed - will fetch REAL Yahoo Finance data
+
+====================================================================================================
+DYNAMIC ML — PER-STOCK 3D / 5D / 7D WEIGHTED HORIZON OPTIMISER
+====================================================================================================
+
+Data Mode: REAL Yahoo Finance
+History: 2 years | Horizons tested: [3, 5, 7] | Threshold: 0.4
+Target: volume+time weighted | Anti-chase: 5% | Universe: 118 stocks
+
+  [NIFTY50] Adani Enterprises... ✓ Best=3D Sharpe=-0.32 Sortino=-0.65 MD=-91.2% WR=39%
+  [NIFTY50] Adani Ports... ✓ Best=7D Sharpe=1.30 Sortino=4.78 MD=-10.7% WR=40%
+  [NIFTY50] Apollo Hospitals... ✓ Best=3D Sharpe=-0.02 Sortino=-0.03 MD=-27.2% WR=48%
+  [NIFTY50] Asian Paints... ✓ Best=5D Sharpe=9.58 Sortino=23.26 MD=-2.2% WR=83%
+  [NIFTY50] Axis Bank... ✓ Best=7D Sharpe=3.84 Sortino=41.74 MD=-1.6% WR=57%
+  [NIFTY50] Bajaj Auto... ✓ Best=5D Sharpe=2.10 Sortino=4.34 MD=-15.2% WR=62%
+  [NIFTY50] Bajaj Finance... ✓ Best=5D Sharpe=0.06 Sortino=0.11 MD=-39.7% WR=46%
+  [NIFTY50] Bajaj Finserv... ✓ Best=5D Sharpe=0.14 Sortino=0.34 MD=-28.5% WR=40%
+  [NIFTY50] Bharat Electronics... ✓ Best=5D Sharpe=0.33 Sortino=0.51 MD=-18.5% WR=67%
+  [NIFTY50] BPCL... ✓ Best=3D Sharpe=0.87 Sortino=1.57 MD=-12.1% WR=50%
+  [NIFTY50] Bharti Airtel... ✓ Best=3D Sharpe=0.80 Sortino=1.96 MD=-21.2% WR=46%
+  [NIFTY50] Britannia... ✓ Best=5D Sharpe=-0.06 Sortino=-0.08 MD=-18.6% WR=49%
+  [NIFTY50] Cipla... 
+1 Failed download:
+['CIPLA.NS']: TypeError("'NoneType' object is not subscriptable")
+✓ Best=3D Sharpe=-0.88 Sortino=-1.39 MD=-44.8% WR=52%
+  [NIFTY50] Coal India... 
+1 Failed download:
+['COALINDIA.NS']: TypeError("'NoneType' object is not subscriptable")
+✓ Best=7D Sharpe=0.76 Sortino=1.50 MD=-20.3% WR=50%
+  [NIFTY50] Dr Reddy's... 
+1 Failed download:
+['DRREDDY.NS']: TypeError("'NoneType' object is not subscriptable")
+✓ Best=3D Sharpe=0.47 Sortino=0.76 MD=-15.9% WR=56%
+  [NIFTY50] Eicher Motors... 
+1 Failed download:
+['EICHERMOT.NS']: TypeError("'NoneType' object is not subscriptable")
+✓ Best=3D Sharpe=0.80 Sortino=1.49 MD=-45.9% WR=50%
+  [NIFTY50] Grasim... ✓ Best=7D Sharpe=2.07 Sortino=2.36 MD=-16.3% WR=76%
+  [NIFTY50] HCL Tech... ✓ Best=3D Sharpe=-1.30 Sortino=-1.50 MD=-66.6% WR=44%
+  [NIFTY50] HDFC Bank... ✓ Best=5D Sharpe=0.75 Sortino=1.19 MD=-7.7% WR=46%
+  [NIFTY50] HDFC Life... ✓ Best=5D Sharpe=1.05 Sortino=2.34 MD=-8.7% WR=59%
+  [NIFTY50] Hero MotoCorp... ✓ Best=5D Sharpe=-4.45 Sortino=-7.43 MD=-5.0% WR=25%
+  [NIFTY50] Hindalco... ✓ Best=5D Sharpe=3.62 Sortino=4.91 MD=-12.1% WR=77%
+  [NIFTY50] Hindustan Unilever... ✓ Best=5D Sharpe=1.02 Sortino=1.22 MD=-18.2% WR=67%
+  [NIFTY50] ICICI Bank... ✓ Best=3D Sharpe=4.48 Sortino=27.98 MD=-3.7% WR=64%
+  [NIFTY50] IndusInd Bank... ✓ Best=3D Sharpe=-0.23 Sortino=-0.34 MD=-63.4% WR=50%
+  [NIFTY50] Infosys... ✓ Best=3D Sharpe=-0.59 Sortino=-0.84 MD=-71.7% WR=47%
+  [NIFTY50] ITC... ✓ Best=5D Sharpe=-2.39 Sortino=-3.48 MD=-61.5% WR=33%
+  [NIFTY50] JSW Steel... ✓ Best=3D Sharpe=0.96 Sortino=1.58 MD=-21.2% WR=57%
+  [NIFTY50] Kotak Bank... ✓ Best=3D Sharpe=2.73 Sortino=4.60 MD=-3.4% WR=61%
+  [NIFTY50] L&T... ✓ Best=5D Sharpe=-0.31 Sortino=-0.46 MD=-33.7% WR=51%
+  [NIFTY50] Mahindra & Mahindra... ✓ Best=3D Sharpe=0.23 Sortino=0.31 MD=-39.0% WR=54%
+  [NIFTY50] Maruti Suzuki... ✓ Best=5D Sharpe=-1.77 Sortino=-2.62 MD=-14.0% WR=50%
+  [NIFTY50] Nestle India... ✓ Best=3D Sharpe=1.37 Sortino=3.40 MD=-3.0% WR=45%
+  [NIFTY50] NTPC... ✓ Best=7D Sharpe=2.87 Sortino=8.84 MD=-6.0% WR=61%
+  [NIFTY50] ONGC... ✓ Best=7D Sharpe=3.76 Sortino=919829006.24 MD=0.0% WR=67%
+  [NIFTY50] Power Grid... ✓ Best=3D Sharpe=1.09 Sortino=2.14 MD=-18.0% WR=48%
+  [NIFTY50] Reliance... ✓ Best=7D Sharpe=0.91 Sortino=23698561.11 MD=-0.3% WR=67%
+  [NIFTY50] SBI Life... ✓ Best=7D Sharpe=1.57 Sortino=3.71 MD=-14.3% WR=57%
+  [NIFTY50] State Bank of India... ✓ Best=7D Sharpe=2.69 Sortino=3.48 MD=-16.3% WR=77%
+  [NIFTY50] Shriram Finance... ✓ Best=7D Sharpe=2.50 Sortino=4.83 MD=-12.8% WR=64%
+  [NIFTY50] Sun Pharma... ✓ Best=7D Sharpe=8.44 Sortino=2325794100.75 MD=-1.2% WR=92%
+  [NIFTY50] Tata Consumer... Traceback (most recent call last):
+  File "/Users/tenoasir/Desktop/files/ML_SYSTEM_FOR_YOUR_MACHINE.py", line 740, in <module>
+    result = analyze_stock(symbol, name, cap)
+  File "/Users/tenoasir/Desktop/files/ML_SYSTEM_FOR_YOUR_MACHINE.py", line 604, in analyze_stock
+    metrics = run_horizon_ensemble(df_clean, h)
+  File "/Users/tenoasir/Desktop/files/ML_SYSTEM_FOR_YOUR_MACHINE.py", line 579, in run_horizon_ensemble
+    return run_ensemble_pipeline(get_models(y_train), X_train, y_train, X_scaled, df_valid, train_size, horizon)
+  File "/Users/tenoasir/Desktop/files/ML_SYSTEM_FOR_YOUR_MACHINE.py", line 541, in run_ensemble_pipeline
+    m.fit(X_train_sel, y_train)
+  File "/Users/tenoasir/Desktop/files/.venv/lib/python3.9/site-packages/lightgbm/sklearn.py", line 1560, in fit
+    super().fit(
+  File "/Users/tenoasir/Desktop/files/.venv/lib/python3.9/site-packages/lightgbm/sklearn.py", line 1049, in fit
+    self._Booster = train(
+  File "/Users/tenoasir/Desktop/files/.venv/lib/python3.9/site-packages/lightgbm/engine.py", line 322, in train
+    booster.update(fobj=fobj)
+  File "/Users/tenoasir/Desktop/files/.venv/lib/python3.9/site-packages/lightgbm/basic.py", line 4155, in update
+    _LIB.LGBM_BoosterUpdateOneIter(
+KeyboardInterrupt
